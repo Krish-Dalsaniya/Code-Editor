@@ -1,0 +1,31 @@
+.file-tree {
+  padding: 10px 0;
+}
+
+.file-tree-item {
+  display: flex;
+  align-items: center;
+  padding: 6px 20px;
+  cursor: pointer;
+  color: var(--text-main);
+  transition: background-color 0.1s;
+}
+
+.file-tree-item:hover {
+  background-color: var(--bg-panel-hover);
+}
+
+.file-tree-item.active {
+  background-color: var(--bg-panel);
+  color: var(--text-light);
+}
+
+.file-icon {
+  margin-right: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.file-name {
+  font-size: 13.5px;
+}

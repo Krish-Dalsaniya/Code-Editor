@@ -1,0 +1,27 @@
+.file-tabs {
+  display: flex;
+  background-color: var(--bg-sidebar);
+  overflow-x: auto;
+}
+
+.file-tab {
+  padding: 10px 20px;
+  background-color: var(--bg-tab-inactive);
+  color: var(--text-muted);
+  font-size: 13px;
+  cursor: pointer;
+  border-right: 1px solid var(--border-color);
+  border-top: 2px solid transparent;
+  min-width: 120px;
+  white-space: nowrap;
+}
+
+.file-tab:hover {
+  background-color: var(--bg-panel);
+}
+
+.file-tab.active {
+  background-color: var(--bg-tab-active);
+  color: var(--text-light);
+  border-top: 2px solid var(--accent-color);
+}
